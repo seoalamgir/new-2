@@ -1,0 +1,135 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  padding: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow-x: hidden;
+  text-align: center;
+  color: #fff;
+  font-family: Arial, sans-serif;
+  background: radial-gradient(circle at top, #40104f, #180027 55%, #080014);
+}
+
+.main-container {
+  width: 100%;
+  max-width: 620px;
+  padding: 36px 22px;
+  border: 1px solid rgba(255,255,255,.2);
+  border-radius: 25px;
+  background: rgba(255,255,255,.08);
+  backdrop-filter: blur(12px);
+  box-shadow: 0 0 40px rgba(255, 0, 150, .2);
+}
+
+.gift {
+  font-size: 82px;
+  animation: bounce 1.5s infinite;
+}
+
+h1 {
+  color: #ffb5df;
+  margin: 20px 0;
+}
+
+h2 {
+  color: #ffd1e8;
+  font-size: 35px;
+}
+
+.year {
+  font-size: clamp(65px, 16vw, 105px);
+  color: #ffd166;
+  text-shadow: 0 0 25px #ff8c00;
+  animation: glow 2s infinite alternate;
+}
+
+h3 {
+  font-size: 30px;
+  color: #ff91c8;
+  margin: 20px 0;
+}
+
+.message {
+  font-size: 17px;
+  line-height: 1.9;
+  color: #fff0f7;
+  margin: 20px 0;
+}
+
+.love {
+  color: #ff6ba9;
+  margin: 25px 0;
+}
+
+button {
+  padding: 14px 25px;
+  background: linear-gradient(45deg, #ff4081, #ff85b3);
+  color: white;
+  border: 0;
+  border-radius: 30px;
+  font-size: 16px;
+  cursor: pointer;
+  margin-top: 20px;
+  transition: transform .3s, box-shadow .3s;
+}
+
+button:hover {
+  transform: scale(1.06);
+  box-shadow: 0 0 20px #ff4081;
+}
+
+button:focus-visible {
+  outline: 3px solid #fff;
+  outline-offset: 4px;
+}
+
+.hidden {
+  display: none;
+}
+
+.firework {
+  font-size: 40px;
+  animation: bounce 2s infinite;
+}
+
+#extra {
+  color: #ffd166;
+  font-size: 20px;
+  margin-top: 20px;
+  line-height: 1.6;
+}
+
+.heart {
+  position: fixed;
+  top: -30px;
+  z-index: 10;
+  pointer-events: none;
+  animation: fall 4s linear forwards;
+}
+
+@keyframes glow {
+  from { text-shadow: 0 0 10px #ff8c00; }
+  to { text-shadow: 0 0 40px #ff4081; }
+}
+
+@keyframes bounce {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-15px); }
+}
+
+@keyframes fall {
+  to { transform: translateY(110vh) rotate(360deg); opacity: 0; }
+}
+
+@media (max-width: 480px) {
+  .main-container { padding: 28px 16px; }
+  h2 { font-size: 27px; }
+  .message { font-size: 15px; }
+}
